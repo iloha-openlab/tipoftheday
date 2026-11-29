@@ -22,7 +22,6 @@ package tokyo.northside.tipoftheday.plaf;
 import java.awt.Component;
 import javax.swing.JDialog;
 import javax.swing.plaf.PanelUI;
-
 import org.jspecify.annotations.Nullable;
 import tokyo.northside.tipoftheday.TipOfTheDay;
 

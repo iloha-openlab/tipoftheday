@@ -153,8 +153,10 @@ public abstract class BasicTipOfTheDayUI extends TipOfTheDayUI {
      * @return a new JDialog to display a TipOfTheDay panel
      */
     @SuppressWarnings("SameParameterValue")
-    protected JDialog createDialog(@Nullable Component parentComponent,
-                                   TipOfTheDay.@Nullable ShowOnStartupChoice choice, boolean showPreviousButton) {
+    protected JDialog createDialog(
+            @Nullable Component parentComponent,
+            TipOfTheDay.@Nullable ShowOnStartupChoice choice,
+            boolean showPreviousButton) {
         Locale locale = parentComponent == null ? null : parentComponent.getLocale();
         String title = UIManager.getString("TipOfTheDay.dialogTitle", locale);
 
