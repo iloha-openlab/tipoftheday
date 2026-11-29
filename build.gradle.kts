@@ -178,8 +178,10 @@ val sonatypeUsername: String? by project
 val sonatypePassword: String? by project
 
 // ---------- publish to sonatype OSSRH
-nexusPublishing {
-    repositories.sonatype {
+nexusPublishing.repositories {
+    sonatype {
+        nexusUrl.set(uri("https://ossrh-staging-api.central.sonatype.com/service/local/"))
+        snapshotRepositoryUrl.set(uri("https://central.sonatype.com/repository/maven-snapshots/"))
         if (sonatypeUsername != null && sonatypePassword != null) {
             username.set(sonatypeUsername)
             password.set(sonatypePassword)
