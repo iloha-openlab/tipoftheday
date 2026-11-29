@@ -49,4 +49,5 @@ SPDX: LGPL-2.1-or-later
 
 - Copyright (c) 2005-2006 Sun Microsystems, Inc., 4150 Network Circle, Santa
   Clara, California 95054, U.S.A. All rights reserved.
-- Copyright (c) 2023-2025 Hiroshi Miura
+- Copyright (c) 2023-2026 Hiroshi Miura
+- Copyright (c) 2026 ILOHA OpenLab LLC

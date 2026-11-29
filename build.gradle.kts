@@ -125,7 +125,7 @@ publishing {
             pom {
                 name.set("tipoftheday")
                 description.set("Java Swing Tip of the Day component library")
-                url.set("https://codeberg.org/miurahr/tipoftheday")
+                url.set("https://github.com/iloha-openlab/tipoftheday")
                 licenses {
                     license {
                         name.set("The GNU Lesser General Public License, Version 2.1")
@@ -141,9 +141,9 @@ publishing {
                     }
                 }
                 scm {
-                    connection.set("scm:git:git://codeberg.org/miurahr/tipoftheday.git")
-                    developerConnection.set("scm:git:git://codeberg.org/miurahr/tipoftheday.git")
-                    url.set("https://codeberg.org/miurahr/tipoftheday")
+                    connection.set("scm:git:git://github.com/iloha-openlab/tipoftheday.git")
+                    developerConnection.set("scm:git:git://github.com/iloha-openlab/tipoftheday.git")
+                    url.set("https://github.com/iloha-openlab/tipoftheday")
                 }
             }
         }
