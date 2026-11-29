@@ -24,7 +24,6 @@ import java.awt.HeadlessException;
 import javax.swing.JDialog;
 import javax.swing.JPanel;
 import javax.swing.UIManager;
-
 import org.jspecify.annotations.Nullable;
 import tokyo.northside.tipoftheday.plaf.DefaultTipOfTheDayUI;
 import tokyo.northside.tipoftheday.plaf.TipOfTheDayUI;
