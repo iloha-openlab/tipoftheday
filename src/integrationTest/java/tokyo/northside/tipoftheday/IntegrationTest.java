@@ -1,5 +1,6 @@
 package tokyo.northside.tipoftheday;
 
+import static org.assertj.core.api.Assertions.assertThat;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
 
@@ -60,7 +61,7 @@ public class IntegrationTest extends AssertJSwingJUnitTestCase {
         }
         JViewport viewport = window.panel(NAME).scrollPane().target().getViewport();
         Component component = viewport.getView();
-        assertTrue("expected a BrowserCanvas but got " + component, component instanceof BrowserCanvas);
+        assertThat(component).isInstanceOf(BrowserCanvas.class);
         assertEquals(TestApplication.TIP4_NAME, component.getName());
 
         float canvasWidth =
